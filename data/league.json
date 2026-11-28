@@ -1,0 +1,23 @@
+{
+  "weeks": {
+    "2026-11-23": {
+      "weekStart": "2026-11-23",
+      "weekIndex": 1,
+      "days": {
+        "2026-11-28": {
+          "date": "2026-11-28",
+          "dayIndex": 2,
+          "token": "VCLvCnolonecO3kl",
+          "mapId": "freech_world",
+          "mapName": "A freech world 2.o",
+          "mapUrl": "https://www.geoguessr.com/maps/6af82e4d1f7fcb2130b950bf",
+          "mode": "move",
+          "roundCount": 5,
+          "timeLimit": 120,
+          "scores": {}
+        }
+      }
+    }
+  },
+  "players": {}
+}
