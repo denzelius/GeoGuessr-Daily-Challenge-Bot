@@ -19,5 +19,30 @@
       }
     }
   },
-  "players": {}
+  "players": {
+    "601b6a626bc0b30001131fb3": {
+      "nick": "espaquito",
+      "country": "US",
+      "discordId": "325096584872329218"
+  },
+    "6af01afe904b766c66d6f784": {
+      "nick": "Ranplux",
+      "country": "US",
+      "discordId": "769743308242419722"
+    },
+    "6ae677daeb2cbb2a25c10796": {
+      "nick": "ButterMcNuggets",
+      "country": "US",
+      "discordId": "612048057273679904"
+    },
+    "6adda0e71d2ceb8645f2413a": {
+      "nick": "RuralArchipelago502",
+      "country": "NL",
+      "discordId": "423238678178037761"
+    },
+    "6923f5a510181a43f8c59b13": {
+      "nick": "LiberalJames",
+      "country": "PH",
+      "discordId": "1082118222637174906"
+    }
 }
