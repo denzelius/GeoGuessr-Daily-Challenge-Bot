@@ -14,7 +14,27 @@
           "mode": "move",
           "roundCount": 5,
           "timeLimit": 120,
-          "scores": {}
+          "scores": {
+             "601b6a626bc0b30001131fb3": 12240,
+             "6af01afe904b766c66d6f784": 15601,
+             "6ae677daeb2cbb2a25c10796": 11142,
+             "6adda0e71d2ceb8645f2413a": 10726
+          }
+        },
+        "2026-11-29": {
+          "date": "2026-11-29",
+          "dayIndex": 2,
+          "token": "54A0FNNwEYmPaaUj",
+          "mapId": "freech_world",
+          "mapName": "A freech world 2.o",
+          "mapUrl": "https://www.geoguessr.com/maps/6af82e4d1f7fcb2130b950bf",
+          "mode": "nmpz",
+          "roundCount": 5,
+          "timeLimit": 30,
+          "scores": {
+             "601b6a626bc0b30001131fb3": 11608,
+             "6adda0e71d2ceb8645f2413a": 18952
+          }
         }
       }
     }
