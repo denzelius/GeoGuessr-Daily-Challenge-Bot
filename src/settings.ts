@@ -77,7 +77,7 @@ function weightedPick<T>(items: T[], weightOf: (x: T) => number): T {
     return items[items.length - 1];
 }
 
-function hasTooManyMove(recent: Array<{ mode?: AllowedModeLower }>, limit = 1): boolean {
+function hasTooManyMove(recent: Array<{ mode?: AllowedModeLower }>, limit = 4): boolean {
     const last7 = recent.slice(0, 7);
     const moves = last7.filter((r) => r.mode === "move").length;
     return moves >= limit;
@@ -108,8 +108,8 @@ function pickMode(
         if (filtered.length > 0) pool = filtered;
     }
 
-    // MOVE max 1 in last 7 days
-    const moveBlocked = hasTooManyMove(recent, 1);
+    // MOVE max 4 in last 7 days
+    const moveBlocked = hasTooManyMove(recent, 4);
     if (moveBlocked && pool.includes("move")) {
         const withoutMove = pool.filter((m) => m !== "move");
         if (withoutMove.length > 0) pool = withoutMove;
@@ -214,19 +214,17 @@ export async function defaultChallenge(opts?: { asDate?: Date }): Promise<Challe
 
     let modeLower = pickMode(chosen, lastMode, recent);
 
-   //Rule: maximum 1 MOVE per week
+   //changed to 4 times a week 
     const movesSoFar = countMovesThisWeek(new Date());
-    if (movesSoFar >= 1 && modeLower === "move") {
+    if (movesSoFar >= 4 && modeLower === "move") {
         const allowed = chosen.modes?.allowed ?? ["move", "nm", "nmpz"];
         const nonMove = allowed.filter((m: string) => m !== "move");
-        modeLower = (nonMove.includes("nmpz") ? "nmpz" : nonMove[0] ?? "nm") as any;
-    }
-
-    // rule — if today is TEN_ROUNDS_DAY, it CANNOT be Move
-    if (weekday === TEN_ROUNDS_DAY && modeLower === "move") {
-        const allowed = chosen.modes?.allowed ?? ["move", "nm", "nmpz"];
-        const nonMove = allowed.filter((m: string) => m !== "move");
-        modeLower = (nonMove.includes("nmpz") ? "nmpz" : nonMove[0] ?? "nm") as any;
+    
+        modeLower = (
+            nonMove.includes("nmpz")
+                ? "nmpz"
+                : nonMove[0] ?? "nm"
+        ) as AllowedModeLower;
     }
 
     const mode = toGameMode(modeLower);
@@ -237,7 +235,7 @@ export async function defaultChallenge(opts?: { asDate?: Date }): Promise<Challe
     } else if (weekday === FAST_ROUND_DAY) {
         timeLimit = 10;
     } else {
-        timeLimit = randomFrom([20, 30, 60]);
+        timeLimit = randomFrom([60, 90, 120]);
     }
 
     return { map, mode, timeLimit, roundCount };
