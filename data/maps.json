@@ -7,8 +7,7 @@
             "modes": {
                 "allowed": [
                     "move",
-                    "nm",
-                    "nmpz"
+                    "nm"
                 ]
             },
             "weight": 3
