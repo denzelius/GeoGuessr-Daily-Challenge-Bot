@@ -12,6 +12,40 @@
             },
             "weight": 3
 
-        }
+        },
+        {
+            "id": "terminus",
+            "name": "Terminus",
+            "url": "https://www.geoguessr.com/maps/64919f3c95165ff26469091a",
+            "modes": {
+                "allowed": [
+                    "move",
+                    "nm"
+                ]
+            },
+            "weight": 1,
+            "cooldownDays": 10,
+            "tags": [
+                "special",
+                "hard"
+            ]
+        },
+        {
+            "id": "aesthetic_world",
+            "name": "Aesthetic World",
+            "url": "https://www.geoguessr.com/maps/611e70006033f40001dc13d6",
+            "modes": {
+                "allowed": [
+                    "move",
+                    "nm",
+                ]
+            },
+            "weight": 2,
+            "cooldownDays": 9,
+            "tags": [
+                "world",
+                "aesthetic"
+            ]
+        },
     ]
 }
