@@ -8,7 +8,7 @@
       "modes": {
         "allowed": ["move", "nm"]
       },
-      "weight": 3
+      "weight": 1
     },
     {
       "id": "terminus",
@@ -18,7 +18,6 @@
         "allowed": ["move", "nm"]
       },
       "weight": 1,
-      "cooldownDays": 10,
       "tags": ["special", "hard"]
     },
     {
@@ -28,9 +27,35 @@
       "modes": {
         "allowed": ["move", "nm"]
       },
-      "weight": 2,
-      "cooldownDays": 9,
+      "weight": 1,
       "tags": ["world", "aesthetic"]
+    },
+    {
+      "id": "yellow_belly",
+      "name": "Yellow Belly",
+      "url": "https://www.geoguessr.com/maps/681ab5c4e47c07651a02582b",
+      "modes": {
+        "allowed": ["nmpz"]
+      },
+      "weight": 1
+    },
+    {
+      "id": "arbitrary_world",
+      "name": "An Arbitrary World",
+      "url": "https://www.geoguessr.com/maps/6089bfcff6a0770001f645dd",
+      "modes": {
+        "allowed": ["move", "nm"]
+      },
+      "weight": 1
+    },
+    {
+      "id": "indoor_world",
+      "name": "An Indoor World",
+      "url": "https://www.geoguessr.com/maps/67756e6c8d7eb43c58faeebe",
+      "modes": {
+        "allowed": ["nmpz"]
+      },
+      "weight": 1
     }
   ]
 }
